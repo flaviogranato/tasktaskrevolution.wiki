@@ -28,6 +28,20 @@ ttr init \
 
 Isso cria a estrutura básica para seu sistema de gerenciamento de projetos.
 
+### Alternativa: Início Rápido com Exemplos
+
+Para um início mais rápido com dados de exemplo para explorar:
+
+```bash
+ttr workspace init --with-examples
+```
+
+Isso cria:
+- Empresas, projetos, tarefas e recursos de exemplo
+- Fluxos de trabalho de exemplo para aprender
+- Um workspace totalmente configurado pronto para usar
+```
+
 ## Passo 2: Criar Sua Primeira Empresa
 
 Empresas são a unidade organizacional de nível superior:
@@ -112,7 +126,44 @@ ttr create task \
 - `--due-date`: Quando a tarefa é devida
 - `--assigned-resources`: Códigos de recursos separados por vírgula (ex: "DEV-001,DSG-001")
 
-## Passo 6: Listar Suas Entidades
+## Passo 6: Ver Detalhes das Entidades
+
+### Descrever uma Tarefa
+
+Ver informações detalhadas sobre uma tarefa:
+
+```bash
+ttr task describe \
+  --code "TASK-001" \
+  --project "WEB-001" \
+  --company "TECH-001"
+```
+
+Isso mostra:
+- Detalhes e status da tarefa
+- Recursos atribuídos
+- Datas e dependências
+- Informações relacionadas
+
+### Descrever um Projeto
+
+Ver informações detalhadas sobre um projeto:
+
+```bash
+ttr project describe \
+  --code "WEB-001" \
+  --company "TECH-001"
+```
+
+### Descrever um Recurso
+
+Ver informações detalhadas sobre um recurso:
+
+```bash
+ttr resource describe --code "DEV-001"
+```
+
+## Passo 7: Listar Suas Entidades
 
 ### Listar Todas as Empresas
 
@@ -153,7 +204,7 @@ ttr list resources
 ttr list resources --company TECH-001
 ```
 
-## Passo 7: Atualizar Entidades
+## Passo 8: Atualizar Entidades
 
 ### Atualizar um Projeto
 
@@ -187,7 +238,29 @@ ttr update resource \
   --email "joao.silva@exemplo.com"
 ```
 
-## Passo 8: Deletar Entidades
+## Passo 9: Validar Seus Dados
+
+Antes de fazer alterações importantes, valide seus dados:
+
+```bash
+# Validar todas as entidades
+ttr validate
+
+# Validar com modo estrito (mais verificações)
+ttr validate --strict
+
+# Validar tipo de entidade específico
+ttr validate --entity-type project
+```
+
+A validação verifica:
+- Integridade dos dados
+- Consistência de referências (empresas, projetos, tarefas)
+- Campos obrigatórios
+- Intervalos de datas
+- Regras de negócio
+
+## Passo 10: Deletar Entidades
 
 **⚠️ Atenção:** A exclusão é permanente!
 

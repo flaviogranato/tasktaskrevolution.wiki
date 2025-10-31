@@ -411,6 +411,106 @@ ttr timezone convert \
 ttr timezone list
 ```
 
+### Gerenciamento de Orçamento
+
+Gerencie orçamentos de projetos:
+
+```bash
+# Criar um orçamento para um projeto
+ttr budget create \
+  --project "ECOMM-001" \
+  --company "ACME" \
+  --amount 500000 \
+  --currency "USD"
+
+# Mostrar detalhes do orçamento
+ttr budget show \
+  --project "ECOMM-001" \
+  --company "ACME"
+
+# Verificar status do orçamento (com alertas)
+ttr budget status \
+  --project "ECOMM-001" \
+  --company "ACME"
+
+# Atualizar valor do orçamento
+ttr budget update \
+  --project "ECOMM-001" \
+  --company "ACME" \
+  --amount 600000
+
+# Listar todos os orçamentos
+ttr budget list --company ACME
+```
+
+### Gerenciamento de Custos
+
+Acompanhe e gerencie custos de projetos:
+
+```bash
+# Adicionar entrada de custo
+ttr cost add \
+  --resource "DEV-001" \
+  --project "ECOMM-001" \
+  --amount 150.00 \
+  --cost-type hourly \
+  --description "Trabalho de desenvolvimento"
+
+# Adicionar custo para tarefa específica
+ttr cost add \
+  --resource "DEV-001" \
+  --project "ECOMM-001" \
+  --task "TASK-001" \
+  --amount 500.00 \
+  --cost-type fixed \
+  --description "Implementação de funcionalidade"
+
+# Calcular custos totais de um projeto
+ttr cost calculate --project "ECOMM-001"
+
+# Gerar relatório de custos
+ttr cost report \
+  --project "ECOMM-001" \
+  --format html
+
+# Gerenciar orçamento via comando cost
+ttr cost budget set \
+  --project "ECOMM-001" \
+  --amount 500000 \
+  --currency "USD"
+
+# Verificar status do orçamento
+ttr cost budget status --project "ECOMM-001"
+```
+
+### Validação de Dados
+
+Valide seu workspace regularmente:
+
+```bash
+# Validação básica (verifica todas as entidades)
+ttr validate
+
+# Validação estrita (verificações adicionais)
+ttr validate --strict
+
+# Validar tipo de entidade específico
+ttr validate --entity-type task
+
+# Validar arquivo específico
+ttr validate --file companies/ACME/company.yaml
+
+# Saída verbosa
+ttr validate --verbose
+```
+
+As verificações de validação incluem:
+- **Integridade de Dados**: Campos faltando, valores inválidos
+- **Consistência de Referências**: Referências válidas de empresa/projeto/tarefa
+- **Regras de Negócio**: Intervalos de datas, restrições
+- **Conformidade de Schema**: Correção da estrutura YAML
+- **Campos Depreciados**: Avisa sobre versões antigas da API
+
 ## Fluxos de Trabalho
 
 ### Fluxo de Configuração Completo de Projeto

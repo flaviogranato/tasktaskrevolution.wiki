@@ -28,6 +28,20 @@ ttr init \
 
 This creates the basic structure for your project management system.
 
+### Alternative: Quick Start with Examples
+
+For a faster start with sample data to explore:
+
+```bash
+ttr workspace init --with-examples
+```
+
+This creates:
+- Sample companies, projects, tasks, and resources
+- Example workflows you can learn from
+- A fully configured workspace ready to use
+```
+
 ## Step 2: Create Your First Company
 
 Companies are the top-level organizational unit:
@@ -112,7 +126,44 @@ ttr create task \
 - `--due-date`: When task is due
 - `--assigned-resources`: Comma-separated resource codes (e.g., "DEV-001,DSG-001")
 
-## Step 6: List Your Entities
+## Step 6: View Entity Details
+
+### Describe a Task
+
+View detailed information about a task:
+
+```bash
+ttr task describe \
+  --code "TASK-001" \
+  --project "WEB-001" \
+  --company "TECH-001"
+```
+
+This shows:
+- Task details and status
+- Assigned resources
+- Dates and dependencies
+- Related information
+
+### Describe a Project
+
+View detailed information about a project:
+
+```bash
+ttr project describe \
+  --code "WEB-001" \
+  --company "TECH-001"
+```
+
+### Describe a Resource
+
+View detailed information about a resource:
+
+```bash
+ttr resource describe --code "DEV-001"
+```
+
+## Step 7: List Your Entities
 
 ### List All Companies
 
@@ -153,7 +204,7 @@ ttr list resources
 ttr list resources --company TECH-001
 ```
 
-## Step 7: Update Entities
+## Step 8: Update Entities
 
 ### Update a Project
 
@@ -187,7 +238,29 @@ ttr update resource \
   --email "john.doe@example.com"
 ```
 
-## Step 8: Delete Entities
+## Step 9: Validate Your Data
+
+Before making important changes, validate your data:
+
+```bash
+# Validate all entities
+ttr validate
+
+# Validate with strict mode (more checks)
+ttr validate --strict
+
+# Validate specific entity type
+ttr validate --entity-type project
+```
+
+Validation checks:
+- Data integrity
+- Reference consistency (companies, projects, tasks)
+- Required fields
+- Date ranges
+- Business rules
+
+## Step 10: Delete Entities
 
 **⚠️ Warning:** Deletion is permanent!
 

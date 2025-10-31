@@ -418,6 +418,106 @@ ttr timezone convert \
 ttr timezone list
 ```
 
+### Budget Management
+
+Manage project budgets:
+
+```bash
+# Create a budget for a project
+ttr budget create \
+  --project "ECOMM-001" \
+  --company "ACME" \
+  --amount 500000 \
+  --currency "USD"
+
+# Show budget details
+ttr budget show \
+  --project "ECOMM-001" \
+  --company "ACME"
+
+# Check budget status (with alerts)
+ttr budget status \
+  --project "ECOMM-001" \
+  --company "ACME"
+
+# Update budget amount
+ttr budget update \
+  --project "ECOMM-001" \
+  --company "ACME" \
+  --amount 600000
+
+# List all budgets
+ttr budget list --company ACME
+```
+
+### Cost Management
+
+Track and manage project costs:
+
+```bash
+# Add a cost entry
+ttr cost add \
+  --resource "DEV-001" \
+  --project "ECOMM-001" \
+  --amount 150.00 \
+  --cost-type hourly \
+  --description "Development work"
+
+# Add cost for specific task
+ttr cost add \
+  --resource "DEV-001" \
+  --project "ECOMM-001" \
+  --task "TASK-001" \
+  --amount 500.00 \
+  --cost-type fixed \
+  --description "Feature implementation"
+
+# Calculate total costs for a project
+ttr cost calculate --project "ECOMM-001"
+
+# Generate cost report
+ttr cost report \
+  --project "ECOMM-001" \
+  --format html
+
+# Manage budget via cost command
+ttr cost budget set \
+  --project "ECOMM-001" \
+  --amount 500000 \
+  --currency "USD"
+
+# Check budget status
+ttr cost budget status --project "ECOMM-001"
+```
+
+### Data Validation
+
+Validate your workspace regularly:
+
+```bash
+# Basic validation (checks all entities)
+ttr validate
+
+# Strict validation (additional checks)
+ttr validate --strict
+
+# Validate specific entity type
+ttr validate --entity-type task
+
+# Validate specific file
+ttr validate --file companies/ACME/company.yaml
+
+# Verbose output
+ttr validate --verbose
+```
+
+Validation checks include:
+- **Data Integrity**: Missing fields, invalid values
+- **Reference Consistency**: Valid company/project/task references
+- **Business Rules**: Date ranges, constraints
+- **Schema Compliance**: YAML structure correctness
+- **Deprecated Fields**: Warns about old API versions
+
 ## Workflows
 
 ### Complete Project Setup Workflow
