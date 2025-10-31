@@ -33,6 +33,9 @@ Complete English documentation for TaskTaskRevolution.
 - [Testing Guide](Testing-Guide-EN)
 - [Migration Guide](Migration-Guide-EN)
 - [API Version Policy](API-Version-Policy-EN)
+- [API Version Command](API-Version-Command-EN) ✅
+- [Test Data Guide](Test-Data-Guide-EN) ✅
+- [Test E2E Guide](Test-E2E-Guide-EN) ✅
 
 ## 🆘 Support
 

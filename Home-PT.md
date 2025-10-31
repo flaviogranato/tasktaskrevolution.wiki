@@ -33,6 +33,9 @@ Documentação completa em português do TaskTaskRevolution.
 - [Guia de Testes](Guia-de-Testes-PT)
 - [Guia de Migração](Guia-de-Migracao-PT)
 - [Política de Versionamento da API](Politica-de-Versionamento-da-API-PT)
+- [Comando API Version](Comando-API-Version-PT) ✅
+- [Guia Test Data](Guia-Test-Data-PT) ✅
+- [Guia Test E2E](Guia-Test-E2E-PT) ✅
 
 ## 🆘 Suporte
 
