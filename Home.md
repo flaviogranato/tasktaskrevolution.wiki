@@ -1,80 +1,87 @@
 # TaskTaskRevolution Documentation
 
-Welcome to the complete documentation wiki for TaskTaskRevolution!
+Welcome to the TaskTaskRevolution documentation!
 
-This wiki contains comprehensive documentation in **English** and **Portuguese** for all features, commands, and functionality.
+This wiki provides comprehensive guides and references for using TaskTaskRevolution, a powerful, flexible, and transparent project management tool.
 
-## 📚 Quick Navigation
+---
 
-### 🌍 Language Selection
-- **[English Documentation](https://github.com/flaviogranato/tasktaskrevolution/wiki/Home-EN)** / [Documentação em Português](https://github.com/flaviogranato/tasktaskrevolution/wiki/Home-PT)
+## 🚀 Quick Start
 
-### 🚀 Getting Started
-- [Installation (EN)](Installation-EN) / [Instalação (PT)](Instalacao-PT)
-- [Quick Start (EN)](Quick-Start-EN) / [Início Rápido (PT)](Inicio-Rapido-PT)
-- [Configuration (EN)](Configuration-EN) / [Configuração (PT)](Configuracao-PT)
+**New to TaskTaskRevolution?** Start here:
 
-### 📖 Feature Guides
+- [Installation Guide](Installation-EN) / [Guia de Instalação](Instalacao-PT)
+- [Quick Start Guide](Quick-Start-EN) / [Guia de Início Rápido](Inicio-Rapido-PT)
+- [Configuration Guide](Configuration-EN) / [Guia de Configuração](Configuracao-PT)
 
-#### Core Features
-- [CPM Guide (EN)](CPM-Guide-EN) / [Guia CPM (PT)](Guia-CPM-PT)
-- [Query System (EN)](Query-System-EN) / [Sistema de Consultas (PT)](Sistema-de-Consultas-PT)
-- [Search System (EN)](Search-System-EN) / [Sistema de Busca (PT)](Sistema-de-Busca-PT)
-- [Timezone System (EN)](Timezone-System-EN) / [Sistema de Timezone (PT)](Sistema-de-Timezone-PT)
+---
 
-#### Advanced Features
-- [Report Guide (EN)](Report-Guide-EN) / [Guia de Relatórios (PT)](Guia-de-Relatorios-PT)
-- [Link and Unlink Guide (EN)](Link-Unlink-Guide-EN) / [Guia de Link e Unlink (PT)](Guia-de-Link-e-Unlink-PT)
-- [Template Guide (EN)](Template-Guide-EN) / [Guia de Templates (PT)](Guia-de-Templates-PT)
-- [Agile Guide (EN)](Agile-Guide-EN) / [Guia Agile (PT)](Guia-Agile-PT)
-- [WIP Guide (EN)](WIP-Guide-EN) / [Guia WIP (PT)](Guia-WIP-PT)
+## 📚 Tutorials
 
-#### Reference & Support
-- [CLI Reference (EN)](CLI-Reference-EN) / [Referência CLI (PT)](Referencia-CLI-PT)
-- [CLI Aliases (EN)](CLI-Aliases-EN) / [Aliases CLI (PT)](Aliases-CLI-PT)
-- [Troubleshooting Guide (EN)](Troubleshooting-Guide-EN) / [Guia de Troubleshooting (PT)](Guia-de-Troubleshooting-PT)
-- [FAQ (EN)](FAQ-EN) / [FAQ (PT)](FAQ-PT)
+**Learn TaskTaskRevolution step by step:**
 
-### 📘 Additional Documentation
+### English
+- **[Basic Commands Tutorial](Basic-Commands-Tutorial-EN)** ⭐ - Perfect for beginners! Learn the essential commands (create, list, update, delete) with examples.
+- **[Complete Tutorial](Complete-Tutorial-EN)** 📖 - Comprehensive guide covering all features from basic to advanced.
+- **[Agile Tutorial](Agile-Tutorial-EN)** 🔄 - Learn how to use TaskTaskRevolution with Scrum and Kanban methodologies.
 
-- [Shell Completions (EN)](Shell-Completions-EN) / [Completions de Shell (PT)](Completions-de-Shell-PT)
-- [Testing Guide (EN)](Testing-Guide-EN) / [Guia de Testes (PT)](Guia-de-Testes-PT)
-- [Migration Guide (EN)](Migration-Guide-EN) / [Guia de Migração (PT)](Guia-de-Migracao-PT)
-- [API Version Policy (EN)](API-Version-Policy-EN) / [Política de Versionamento da API (PT)](Politica-de-Versionamento-da-API-PT)
+### Português
+- **[Tutorial de Comandos Básicos](Tutorial-Comandos-Basicos-PT)** ⭐ - Perfeito para iniciantes! Aprenda os comandos essenciais (create, list, update, delete) com exemplos.
+- **[Tutorial Completo](Tutorial-Completo-PT)** 📖 - Guia abrangente cobrindo todos os recursos do básico ao avançado.
+- **[Tutorial Agile](Tutorial-Agile-PT)** 🔄 - Aprenda como usar TaskTaskRevolution com metodologias Scrum e Kanban.
 
-## 🎯 What is TaskTaskRevolution?
+---
 
-TaskTaskRevolution is a powerful, feature-rich project management system built with Rust. It provides comprehensive tools for managing companies, projects, tasks, and resources with advanced querying, searching, reporting capabilities, and multi-timezone support for global projects.
+## 📖 Feature Guides
 
-## ✨ Key Features
+### Core Features
+- [Critical Path Method (CPM)](CPM-Guide-EN) / [Método do Caminho Crítico](Guia-CPM-PT)
+- [Query System](Query-System-EN) / [Sistema de Consultas](Sistema-de-Consultas-PT)
+- [Search System](Search-System-EN) / [Sistema de Busca](Sistema-de-Busca-PT)
+- [Timezone System](Timezone-System-EN) / [Sistema de Timezone](Sistema-de-Timezone-PT)
 
-- **Company & Project Management**: Hierarchical organization of work
-- **Task Management**: Full lifecycle task tracking with dependencies
-- **Resource Management**: People and asset tracking with WIP limits
-- **CPM (Critical Path Method)**: Advanced scheduling and path analysis
-- **Multi-Timezone Support**: Global project coordination
-- **Query & Search**: Powerful filtering and search capabilities
-- **Agile Support**: Scrum and Kanban methodologies
-- **Reporting**: Comprehensive report generation
-- **Template System**: Quick project scaffolding
+### Reports & Templates
+- [Report Guide](Report-Guide-EN) / [Guia de Relatórios](Guia-de-Relatorios-PT)
+- [Link and Unlink Guide](Link-Unlink-Guide-EN) / [Guia de Link e Unlink](Guia-de-Link-e-Unlink-PT)
+- [Template Guide](Template-Guide-EN) / [Guia de Templates](Guia-de-Templates-PT)
 
-## 📖 Documentation Structure
+### Agile & Resource Management
+- [Agile Guide](Agile-Guide-EN) / [Guia Agile](Guia-Agile-PT)
+- [WIP Guide](WIP-Guide-EN) / [Guia WIP](Guia-WIP-PT)
 
-This wiki is organized into:
+---
 
-1. **Getting Started**: Installation and initial setup
-2. **Feature Guides**: Detailed guides for each feature
-3. **Advanced Guides**: Advanced topics (Agile, WIP, etc.)
-4. **Reference**: Complete CLI command reference
-5. **Support**: Troubleshooting and FAQs
+## 📘 Reference Documentation
 
-## 🔗 External Links
+- [CLI Commands Reference](CLI-Reference-EN) / [Referência de Comandos CLI](Referencia-CLI-PT)
+- [CLI Aliases](CLI-Aliases-EN) / [Aliases CLI](Aliases-CLI-PT)
+- [Shell Completions](Shell-Completions-EN) / [Completions de Shell](Completions-de-Shell-PT)
+- [Testing Guide](Testing-Guide-EN) / [Guia de Testes](Guia-de-Testes-PT)
+- [Migration Guide](Migration-Guide-EN) / [Guia de Migração](Guia-de-Migracao-PT)
+- [API Version Policy](API-Version-Policy-EN) / [Política de Versionamento da API](Politica-de-Versionamento-da-API-PT)
+- [API Version Command](API-Version-Command-EN) / [Comando API Version](Comando-API-Version-PT)
+- [Test Data Guide](Test-Data-Guide-EN) / [Guia Test Data](Guia-Test-Data-PT)
+- [Test E2E Guide](Test-E2E-Guide-EN) / [Guia Test E2E](Guia-Test-E2E-PT)
 
-- [GitHub Repository](https://github.com/flaviogranato/tasktaskrevolution)
-- [Issues](https://github.com/flaviogranato/tasktaskrevolution/issues)
-- [Releases](https://github.com/flaviogranato/tasktaskrevolution/releases)
+---
+
+## 🆘 Support
+
+- [Troubleshooting Guide](Troubleshooting-Guide-EN) / [Guia de Troubleshooting](Guia-de-Troubleshooting-PT)
+- [FAQ](FAQ-EN) / [FAQ](FAQ-PT)
+
+---
+
+## 🌐 Choose Your Language
+
+**Prefer English?** → [English Documentation](Home-EN)  
+**Prefere Português?** → [Documentação em Português](Home-PT)
 
 ---
 
 **Version:** v0.7.0  
 **Last Updated:** 2025-01-31
+
+---
+
+*TaskTaskRevolution - A powerful, flexible, and transparent project management tool that puts you in control.*
