@@ -8,6 +8,12 @@ Documentação completa em português do TaskTaskRevolution.
 - [Guia de Início Rápido](Inicio-Rapido-PT)
 - [Guia de Configuração](Configuracao-PT)
 
+## 📚 Tutoriais
+
+- [Tutorial de Comandos Básicos](Tutorial-Comandos-Basicos-PT) ✅ - Guia passo a passo simples para iniciantes
+- [Tutorial Completo](Tutorial-Completo-PT) ✅ - Guia abrangente cobrindo todos os recursos
+- [Tutorial Agile](Tutorial-Agile-PT) ✅ - Fluxos de trabalho Agile (Scrum e Kanban)
+
 ## 📖 Guias de Funcionalidades
 
 ### Funcionalidades Principais

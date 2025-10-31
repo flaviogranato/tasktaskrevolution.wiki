@@ -8,6 +8,12 @@ Complete English documentation for TaskTaskRevolution.
 - [Quick Start Guide](Quick-Start-EN)
 - [Configuration Guide](Configuration-EN)
 
+## 📚 Tutorials
+
+- [Basic Commands Tutorial](Basic-Commands-Tutorial-EN) ✅ - Simple step-by-step guide for beginners
+- [Complete Tutorial](Complete-Tutorial-EN) ✅ - Comprehensive guide covering all features
+- [Agile Tutorial](Agile-Tutorial-EN) ✅ - Agile workflows (Scrum and Kanban)
+
 ## 📖 Feature Guides
 
 ### Core Features
